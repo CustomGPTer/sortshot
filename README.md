@@ -10,7 +10,32 @@
 
 ## About Sortshot
 
-Sortshot is a free Android app that files the photos you take straight into your own folders, with tags, notes, search and an optional Google Drive copy. It uses your phone's own camera. No adverts, no account.
+Pick a folder, tap Shoot, and the phone's own camera opens. When you close it, what you took is in that folder, not in one long camera roll.
+
+### Filing
+
+- **Your camera, your folders:** The phone's full camera, for photos and video. Shots are moved, not copied, so the Camera folder stays clear.
+- **Only what you shot through it:** Filing stops the moment the camera closes. Photos you take by opening the camera yourself are never touched.
+- **Folders and sub-folders:** They live in DCIM › Sortshot, so each one shows as an album in the Gallery, with names you can read on a computer.
+- **One tap from anywhere:** A home-screen shortcut for each folder, a quick-settings tile, and a Switch folder button while you shoot.
+
+### Finding
+
+- **Tags and notes:** On one photo or many at once. Say a note instead of typing it, or set tags before you shoot.
+- **They travel with the photo:** Written into JPEG files in the standard place, so they are still there on a computer or in Drive.
+- **Search:** Across every folder, by tag, note, file name, folder or date.
+
+### Sharing
+
+- **Timestamp on the photo:** Switch it on and the date and time, and the place if you like, are printed in the corner as each photo is filed.
+- **Stamped copies:** A copy with the date, folder, note, tags or location printed on it. The original stays as it was.
+- **PDF report and zip:** A folder as a PDF, two photos to a page with their notes, or as a zip with a list of every photo's tags and notes.
+
+### Keeping
+
+- **Google Drive backup:** Chosen folders copied to a Sortshot folder in your own Drive, over Wi-Fi. Sortshot sees only the files it put there.
+- **Hide from the Gallery:** A switch for each folder, or for all of them.
+- **A 30-day bin:** Anything you delete in Sortshot waits 30 days and goes back with one tap.
 
 ## Download the Sortshot APK
 
