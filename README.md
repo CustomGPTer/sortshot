@@ -15,7 +15,7 @@ Pick a folder, tap Shoot, and the phone's own camera opens. When you close it, w
 ### Filing
 
 - **Your camera, your folders:** The phone's full camera, for photos and video. Shots are moved, not copied, so the Camera folder stays clear.
-- **Only what you shot through it:** Filing stops the moment the camera closes. Photos you take by opening the camera yourself are never touched.
+- **Only what you shot through it:** Filing stops the moment the camera closes. Photos you take by opening the camera yourself are never touched, unless you tap to carry on.
 - **Folders and sub-folders:** They live in DCIM › Sortshot, so each one shows as an album in the Gallery, with names you can read on a computer.
 - **One tap from anywhere:** A home-screen shortcut for each folder, a quick-settings tile, and a Switch folder button while you shoot.
 
