@@ -1,7 +1,6 @@
-Sortshot 1.3.4
+## Sortshot 1.3.5
 
-New
-- Now in eight languages: English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese.
-- Sortshot follows your phone's language, or pick one in Settings > App > Language.
+- Screen readers now say which switch is which in Settings, Drive and the folder list
+- The clock and battery stay readable over the black photo viewer when the phone is in light mode
 
-Nothing else has changed. Install over your current Sortshot to keep everything.
+Installs over the earlier version and keeps everything.
